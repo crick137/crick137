@@ -1,35 +1,38 @@
 <div align="center">
-  <img src="./assets/rick-os.svg" alt="Rick OS boot console" width="100%" />
+  <img src="./assets/rick-os.svg" alt="Rick Laboratory 01" width="100%" />
+  <p><sub>RICK / LAB-01 · personal creative systems lab</sub></p>
 </div>
 
 <details open>
-<summary><b>boot log</b> · click to inspect the system</summary>
+<summary><b>LAB NOTE 001</b> · read the operator's note</summary>
 
-# 你好，我是 Rick 👋
+# 我把奇怪的想法，做成能被使用的系统。
 
-我把想法做成能运行、能验证、能继续迭代的产品。
+我在 **AI、隐私、Web 和自动化** 之间搭一个小型实验室。
 
-`AI` `privacy` `web` `automation`
+我不追求做更多 demo。我更在意一个系统有没有自己的性格，能不能让复杂的东西变得顺手、好玩，而且值得继续迭代。
+
+`AI` · `privacy` · `web` · `automation`
 
 ```text
-[ OK ] product experiments loaded
-[ OK ] open source hooks connected
-[ -- ] waiting for the next useful idea
+[ signal ] looking for a real problem
+[ build  ] turning the idea into a small machine
+[ replay ] learning from what actually happened
 ```
 
 </details>
 
-## current process
+## current signal
 
 <table>
 <tr>
-<td width="33%"><b>observe</b><br />找到真实问题，不先堆技术。</td>
-<td width="33%"><b>prototype</b><br />把想法压缩成能被使用的东西。</td>
-<td width="33%"><b>replay</b><br />让结果可复盘，让下一次更快。</td>
+<td width="33%"><b>01 / OBSERVE</b><br />先找到真实问题，再决定要不要写代码。</td>
+<td width="33%"><b>02 / PROTOTYPE</b><br />把抽象想法压缩成一个能被使用的东西。</td>
+<td width="33%"><b>03 / REPLAY</b><br />让结果可复盘，让下一次变得更快。</td>
 </tr>
 </table>
 
-## running experiments
+## selected systems
 
 <table>
 <tr>
@@ -37,7 +40,7 @@
 
 ### [RickTV](https://github.com/crick137/ricktv)
 
-个人视频流媒体 Web App。
+把视频体验做成一台可以持续打磨的 Web machine。
 
 `TypeScript` · `Web Product`
 
@@ -46,7 +49,7 @@
 
 ### [Veil](https://github.com/crick137/Veil)
 
-隐私代理、隔离浏览器与 Identity Studio。
+把身份、网络和浏览隔离做成默认体验。
 
 `Rust` · `Privacy`
 
@@ -57,7 +60,7 @@
 
 ### [BotArena Replayable Duel](https://github.com/crick137/botarena-replayable-duel)
 
-可复盘的密封竞价对战场。
+把策略变成可复盘、可比较、会产生反馈的竞技场。
 
 `JavaScript` · `Game Systems`
 
@@ -66,7 +69,7 @@
 
 ### [TranTradingLab](https://github.com/crick137/tran-trading-lab)
 
-交易研究与内容平台。
+让研究、行情和内容在同一张工作台上形成回路。
 
 `TypeScript` · `Research`
 
@@ -74,18 +77,18 @@
 </tr>
 </table>
 
-## open source hooks
+## open source / field work
 
 正在参与 [AsyncAPI Modelina](https://github.com/asyncapi/modelina) 与 [AsyncAPI Bindings](https://github.com/asyncapi/bindings) 的文档和问题修复。
 
 ## telemetry
 
 <div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=crick137&theme=dark&hide_border=true&background=00000000&ring=7dffb2&fire=ff8c69&currStreakLabel=7dffb2" alt="GitHub contribution streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=crick137&theme=dark&hide_border=true&background=00000000&ring=ffb07c&fire=ff6b5f&currStreakLabel=ffb07c" alt="GitHub contribution streak" />
 </div>
 
 <details>
-<summary><b>easter egg</b> · 你找到了隐藏入口</summary>
+<summary><b>hidden terminal</b> · 你找到了隐藏入口</summary>
 
 ```text
 rick@lab:~$ cat /etc/motd
