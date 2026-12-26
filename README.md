@@ -6,11 +6,11 @@
 <details open>
 <summary><b>LAB NOTE 001</b> · read the operator's note</summary>
 
-# 我把奇怪的想法，做成能被使用的系统。
+# I turn strange ideas into usable systems.
 
-我在 **AI、隐私、Web 和自动化** 之间搭一个小型实验室。
+I build small experiments across **AI, privacy, the web, and automation**.
 
-我不追求做更多 demo。我更在意一个系统有没有自己的性格，能不能让复杂的东西变得顺手、好玩，而且值得继续迭代。
+I am less interested in shipping more demos than in giving each system a point of view, making complex things feel natural, and leaving room for the next iteration.
 
 `AI` · `privacy` · `web` · `automation`
 
@@ -26,9 +26,9 @@
 
 <table>
 <tr>
-<td width="33%"><b>01 / OBSERVE</b><br />先找到真实问题，再决定要不要写代码。</td>
-<td width="33%"><b>02 / PROTOTYPE</b><br />把抽象想法压缩成一个能被使用的东西。</td>
-<td width="33%"><b>03 / REPLAY</b><br />让结果可复盘，让下一次变得更快。</td>
+<td width="33%"><b>01 / OBSERVE</b><br />Start with a real problem before choosing the technology.</td>
+<td width="33%"><b>02 / PROTOTYPE</b><br />Compress the idea into something people can actually use.</td>
+<td width="33%"><b>03 / REPLAY</b><br />Keep the result measurable, then make the next version sharper.</td>
 </tr>
 </table>
 
@@ -40,7 +40,7 @@
 
 ### [RickTV](https://github.com/crick137/ricktv)
 
-把视频体验做成一台可以持续打磨的 Web machine。
+A personal streaming machine built to keep getting better.
 
 `TypeScript` · `Web Product`
 
@@ -49,7 +49,7 @@
 
 ### [Veil](https://github.com/crick137/Veil)
 
-把身份、网络和浏览隔离做成默认体验。
+Privacy proxy, isolated browsing, and identity tooling as a default experience.
 
 `Rust` · `Privacy`
 
@@ -60,7 +60,7 @@
 
 ### [BotArena Replayable Duel](https://github.com/crick137/botarena-replayable-duel)
 
-把策略变成可复盘、可比较、会产生反馈的竞技场。
+A strategy arena built around replay, comparison, and feedback loops.
 
 `JavaScript` · `Game Systems`
 
@@ -69,7 +69,7 @@
 
 ### [TranTradingLab](https://github.com/crick137/tran-trading-lab)
 
-让研究、行情和内容在同一张工作台上形成回路。
+A shared workbench where research, markets, and content form one loop.
 
 `TypeScript` · `Research`
 
@@ -79,7 +79,7 @@
 
 ## open source / field work
 
-正在参与 [AsyncAPI Modelina](https://github.com/asyncapi/modelina) 与 [AsyncAPI Bindings](https://github.com/asyncapi/bindings) 的文档和问题修复。
+Contributing documentation and issue fixes to [AsyncAPI Modelina](https://github.com/asyncapi/modelina) and [AsyncAPI Bindings](https://github.com/asyncapi/bindings).
 
 ## telemetry
 
@@ -88,7 +88,7 @@
 </div>
 
 <details>
-<summary><b>hidden terminal</b> · 你找到了隐藏入口</summary>
+<summary><b>hidden terminal</b> · you found the back door</summary>
 
 ```text
 rick@lab:~$ cat /etc/motd
