@@ -79,14 +79,12 @@ I build products, tools, and experiments at the intersection of **AI · privacy 
 
 ## 开源活动
 
-最近也在参与 [AsyncAPI Modelina](https://github.com/asyncapi/modelina) 与 [AsyncaPI Bindings](https://github.com/asyncapi/bindings) 的文档和问题修复。
+最近也在参与 [AsyncAPI Modelina](https://github.com/asyncapi/modelina) 与 [AsyncAPI Bindings](https://github.com/asyncapi/bindings) 的文档和问题修复。
 
 ## GitHub 轨迹
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=crick137&show_icons=true&hide_border=true&theme=tokyonight&bg_color=00000000&title_color=67e8f9&icon_color=a78bfa&text_color=cbd5e1" alt="Rick's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crick137&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=67e8f9&text_color=cbd5e1" alt="Top languages" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=crick137&theme=tokyonight&hide_border=true&background=00000000&ring=67e8f9&fire=f59e0b&currStreakLabel=67e8f9" alt="GitHub contribution streak" />
 
@@ -107,7 +105,7 @@ I build products, tools, and experiments at the intersection of **AI · privacy 
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2600&pause=900&color=67E8F9&center=true&vCenter=true&width=620&lines=Build+small.+Learn+fast.+Ship+often.;Make+complex+systems+feel+simple.;Privacy%2C+play%2C+and+useful+software." alt="Typing tagline" />
 
-<sub>如果你也在做有趣的东西，欢迎从一个 issue 或 discussion 开始。</sub>
+<sub>如果你也升有趣的东西，欢迎从一个 issue 或 discussion 开始。</sub>
 
 </div>
 
