@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/rick-os.svg" alt="Rick Laboratory 01" width="100%" />
+  <img src="./assets/lab-01.svg" alt="Rick Laboratory 01" width="100%" />
   <p><sub>RICK / LAB-01 · personal creative systems lab</sub></p>
 </div>
 
